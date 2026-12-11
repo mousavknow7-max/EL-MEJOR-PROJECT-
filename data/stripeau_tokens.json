@@ -1,0 +1,29 @@
+{
+  "curl_cffi": {
+    "version": "0.15.0",
+    "supported": [
+      "chrome131",
+      "chrome124",
+      "chrome120",
+      "chrome110",
+      "chrome107",
+      "edge101",
+      "edge99"
+    ]
+  },
+  "browser_rotate_idx": 6,
+  "last_impersonate": "edge101",
+  "ud_id": "angel_ba3bc3715cfc4ecf91c880917c0af29c",
+  "cart_token": "U2FsdGVkX1/zwEbGtEtj0KXCVXiALr0xfEmQW7lKjfDhAb18bb1eo/PLS9PNmJExKLTFn3hPgcvo+XsiJzr3InAkcRkk8rT5IBVB6eqKifnhvv5GruSaGkZwaUGopA1TeTVm8CLiU7hJkBtGGT8wVM6PhPPl6uFRPPsbv5tYho5cMnICp67MCz70q8iw7UqO+8vts9QhJgdmqGLpPE4iGD8phTG2103/Gb1x60NySY3+biE0GUzU6gav4QVf6f2qrixZQ+6AdxfDAP0yJTtjGA==",
+  "cart_exp": 1794174942356,
+  "elements_token": "D4cmoUFO8bV-4LeeYHOhuBcCJQXIrFvY_Ly2eT0rnkxQG7Kb-PvDW_xDqAGZH3IwV2bTzlJ3O4bMmrnu-TKBO6Avifh4JWhlzT0734hXBugOX5A8hAOXKAgAVd9N-T_2o1HA-l1a2XhZxCiu9eNZ8bZtnHZDBZHZSb_CX1Dt83ICo42jFdTAhwaf_VK9YPIFnrs99nj6KXKY",
+  "elements_exp": 1794092147821,
+  "stripe": {
+    "client_session_id": "39751e2a-d2c7-49a9-b572-9a720fa4e463",
+    "elements_session_id": "elements_session_616ea93df059",
+    "elements_config_id": "0e1e70b0-0e17-44e7-8cad-e690fb7ad64f",
+    "guid": "42d90b52757d4dc79d88df1fdb0cb3982fce6945",
+    "muid": "6eafe6f05ce74a548a8504930a6dc7ba61edce7b",
+    "sid": "a667e2379ebe43da8c2e5c936f2741d777fdf418"
+  }
+}
